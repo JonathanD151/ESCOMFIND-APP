@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@android:color/white"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+    <!-- LOGO -->
+    <ImageView
+        android:id="@+id/fotoperfil"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:src="@drawable/escomfind_logo"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="12dp"
+        android:contentDescription="@string/foto_de_perfil" />
+
+    <TextView
+        android:text="@string/datos_personales"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="#010F49"
+        android:layout_marginBottom="12dp"
+        android:layout_height="wrap_content"
+         android:layout_width="wrap_content"/>
+
+    <!-- TARJETA DE DATOS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_card"
+        android:padding="16dp"
+        android:layout_marginBottom="18dp">
+
+        <!-- Usuario -->
+        <TextView
+            android:text="@string/usuario_1"
+            android:textColor="#777"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:textSize="13sp"/>
+
+        <TextView
+            android:id="@+id/txtUsuario"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+        <!-- Nombre -->
+        <TextView
+            android:text="@string/nombre_1"
+            android:textColor="#777"
+            android:textSize="13sp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+        <TextView
+            android:id="@+id/txtNombre"
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+        <!-- Apellidos -->
+        <TextView
+            android:text="@string/apellido_paterno_1"
+            android:textColor="#777"
+            android:textSize="13sp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+        <TextView
+            android:id="@+id/txtApellidoPaterno"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="12dp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+        <TextView
+            android:text="@string/apellido_materno_1"
+            android:textColor="#777"
+            android:textSize="13sp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+        <TextView
+            android:id="@+id/txtApellidoMaterno"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+        <TextView
+            android:text="Estatus"
+            android:textColor="#777"
+            android:textSize="13sp"
+            android:layout_marginTop="12dp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+        <TextView
+            android:id="@+id/txtEstatus"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+    </LinearLayout>
+
+    <!-- OPCIONES -->
+    <TextView
+        android:id="@+id/tvComoUsar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="¿Cómo usar Escomfind?"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:background="@drawable/bg_option"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"
+        android:clickable="true"/>
+
+    <TextView
+        android:id="@+id/recomendaciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recomendaciones de uso"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:background="@drawable/bg_option"
+        android:padding="12dp"
+        android:layout_marginBottom="18dp"
+        android:clickable="true"/>
+
+    <!-- BOTONES -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnVerificate"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Verifícate ahora"
+                android:textColor="#01040D"
+                app:icon="@drawable/verificado_icono"
+                app:iconTint="#01040D"
+                app:iconGravity="start"
+                app:strokeColor="#01040D"
+                app:strokeWidth="1dp"
+                android:backgroundTint="@android:color/white"
+                android:layout_marginBottom="4dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/cambiardatos"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/modificardatos"
+                android:textColor="#04145D"
+                app:icon="@drawable/icono_modificar"
+                app:iconTint="#04145D"
+                app:iconGravity="start"
+                app:strokeColor="#04145D"
+                app:strokeWidth="1dp"
+                android:backgroundTint="@android:color/white"
+                android:layout_marginBottom="4dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/cerrarsesion"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/cerrarsesion"
+                android:textColor="#810101"
+                app:icon="@drawable/cerrar_sesion_icono"
+                app:iconTint="#810101"
+                app:iconGravity="start"
+                app:strokeColor="#810101"
+                app:strokeWidth="1dp"
+                android:backgroundTint="@android:color/white"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/desactivarcuenta"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/desactivar_cuenta"
+                android:textColor="#810101"
+                app:icon="@drawable/boton_borrar"
+                app:iconTint="#810101"
+                app:iconGravity="start"
+                app:strokeColor="#810101"
+                app:strokeWidth="1dp"
+                android:backgroundTint="@android:color/white"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <include
+        android:id="@+id/navBar"
+        layout="@layout/navegacion_bar" />
+
+
+</LinearLayout>

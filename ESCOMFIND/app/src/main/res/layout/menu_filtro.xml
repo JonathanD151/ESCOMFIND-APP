@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="260dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_popup_filtro">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- ESTADO -->
+        <TextView
+            android:layout_width="match_parent"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"
+            android:text="@string/estado"
+            android:textStyle="bold"
+            android:paddingBottom="6dp"/>
+
+        <CheckBox
+            android:id="@+id/checkeuo"
+            android:layout_width="match_parent"
+            android:buttonTint="@color/gray"
+            android:textColor="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:layout_height="wrap_content"
+            android:text="@string/encontre_un_objeto"/>
+
+        <CheckBox
+            android:id="@+id/checkbuo"
+            android:buttonTint="@color/gray"
+            android:layout_width="match_parent"
+            android:textColor="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:layout_height="wrap_content"
+            android:text="@string/busco_un_objeto"/>
+
+        <CheckBox
+            android:id="@+id/checkEncontrados"
+            android:buttonTint="@color/gray"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:text="@string/Reclamado"/>
+
+
+        <!-- ORDEN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/orden"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:paddingTop="12dp"
+            android:paddingBottom="6dp"/>
+
+        <CheckBox
+            android:id="@+id/checkRecientes"
+            android:layout_width="match_parent"
+            android:textColor="@color/gray"
+            android:buttonTint="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:layout_height="wrap_content"
+            android:text="@string/m_s_recientes"/>
+
+        <CheckBox
+            android:id="@+id/checkAntiguos"
+            android:layout_width="match_parent"
+            android:buttonTint="@color/gray"
+            android:textColor="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:layout_height="wrap_content"
+            android:text="@string/mas_antiguos"/>
+
+
+        <!-- CATEGORÍA -->
+        <TextView
+            android:layout_width="match_parent"
+            android:buttonTint="@color/gray"
+            android:layout_height="wrap_content"
+            android:text="@string/categor_a"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:paddingTop="12dp"
+            android:paddingBottom="6dp"/>
+
+        <CheckBox android:id="@+id/checkRopa"
+            android:layout_width="match_parent"
+            android:textColor="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:buttonTint="@color/gray"
+            android:layout_height="wrap_content"
+            android:text="@string/ropa"/>
+
+        <CheckBox android:id="@+id/checkElectronicos"
+            android:layout_width="match_parent"
+            android:buttonTint="@color/gray"
+            android:textColor="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:layout_height="wrap_content"
+            android:text="@string/dispositivos_electr_nicos"/>
+
+        <CheckBox android:id="@+id/checkMaterial"
+            android:textColor="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:buttonTint="@color/gray"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/material_escolar"/>
+
+        <CheckBox android:id="@+id/checkBotellas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gray"
+            android:buttonTint="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:text="@string/botellas_tuppers_u_otros"/>
+
+        <CheckBox android:id="@+id/checkCartera"
+            android:layout_width="match_parent"
+            android:buttonTint="@color/gray"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:text="@string/cartera_dinero_tarjetas_etc"/>
+
+        <CheckBox android:id="@+id/checkAccesorios"
+            android:layout_width="match_parent"
+            android:buttonTint="@color/gray"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:text="@string/accesorios"/>
+
+        <CheckBox android:id="@+id/checkCredencial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gray"
+            android:buttonTint="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:text="@string/credencial"/>
+
+        <CheckBox android:id="@+id/checkOtros"
+            android:textColor="@color/gray"
+            android:buttonTint="@color/gray"
+            android:backgroundTint="@color/gray"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/otros"/>
+
+    </LinearLayout>
+</ScrollView>

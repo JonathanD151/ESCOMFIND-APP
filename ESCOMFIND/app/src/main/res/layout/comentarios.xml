@@ -1,0 +1,40 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="#FFFFFF"
+    android:orientation="vertical">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerComentarios"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <EditText
+            android:id="@+id/etComentario"
+            android:layout_width="0dp"
+            android:textColorHint="@color/gray"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/black"
+            android:layout_weight="1"
+            android:hint="Escribe un comentario"/>
+
+        <ImageButton
+            android:id="@+id/btnEnviarComentario"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:src="@drawable/icono_enviar"/>
+    </LinearLayout>
+
+    <include
+        android:id="@+id/navBar"
+        layout="@layout/navegacion_bar" />
+
+</LinearLayout>

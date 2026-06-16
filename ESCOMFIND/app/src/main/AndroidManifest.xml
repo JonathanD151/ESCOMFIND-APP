@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+
+        android:theme="@style/Theme.ESCOMFIND">
+
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".RegistroActivity" />
+        <activity android:name=".usuarioactivities.HomeActivity" />
+        <activity android:name=".usuarioactivities.PerfilActivity" />
+        <activity android:name=".usuarioactivities.PublicarActivity" />
+        <activity android:name=".usuarioactivities.PublicacionesActivity" />
+        <activity android:name=".usuarioactivities.NavegacionActivity" />
+        <activity android:name=".usuarioactivities.BusquedaActivity" />
+        <activity android:name=".usuarioactivities.ModificarDatosActivity"/>
+        <activity android:name=".usuarioactivities.ComentariosActivity" />
+        <activity android:name=".recomendaciones.ComoUsarActivity"/>
+        <activity android:name=".recomendaciones.RecomendacionesActivity"/>
+        <activity android:name=".usuarioactivities.VerificacionActivity"/>
+        <activity android:name=".legalidad.PrivacidadActivity"/>
+        <activity android:name=".legalidad.TerminosActivity"/>
+
+        <activity android:name=".usuarioactivities.EditarPublicacionActivity" />
+        <activity android:name=".usuarioactivities.adapters.PublicacionAdapter"
+            tools:ignore="Instantiatable" />
+
+
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <service
+            android:name=".utilidades.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+    </application>
+
+</manifest>

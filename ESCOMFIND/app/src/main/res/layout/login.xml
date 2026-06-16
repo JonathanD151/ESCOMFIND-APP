@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:gravity="center"
+    android:padding="32dp">
+
+
+    <ImageView
+        android:id="@+id/ESCOMFIND"
+        android:layout_width="356dp"
+        android:layout_height="60dp"
+        android:layout_marginBottom="32dp"
+        android:contentDescription="@string/escomfind"
+        android:src="@drawable/escomfindw" />
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/inicio_de_sesion"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="32dp" />
+
+    <EditText
+        android:id="@+id/Usuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints=""
+        android:hint="@string/nombre_de_usuario"
+        android:inputType="textPersonName"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/gray"
+        android:backgroundTint="@color/teal_700"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/Contrasena"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints=""
+        android:hint="@string/contrasena"
+        android:inputType="textPassword"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/gray"
+        android:backgroundTint="@color/teal_700"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnaceptar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/aceptar"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#0F0F76"
+        android:padding="11dp" />
+
+</LinearLayout>

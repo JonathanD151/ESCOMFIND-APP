@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "400475307577",
+    "project_id": "escomfindatabase",
+    "storage_bucket": "escomfindatabase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400475307577:android:fde3ec249cdea146cd17e8",
+        "android_client_info": {
+          "package_name": "com.example.escomfind"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqnNYujiBe7zuxDn36KcRNeHEqibz5rzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp"
+    android:backgroundTint="@android:color/white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- IMAGEN DE PERFIL -->
+        <ImageView
+            android:id="@+id/imgPerfil"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/user_vector"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_circle"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- NOMBRE -->
+        <TextView
+            android:id="@+id/tvNombreUsuario"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Juan Pérez"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@android:color/black"
+            android:layout_marginStart="12dp"
+            app:layout_constraintTop_toTopOf="@id/imgPerfil"
+            app:layout_constraintStart_toEndOf="@id/imgPerfil"
+            app:layout_constraintEnd_toStartOf="@id/chipVerificado"/>
+
+        <!-- FECHA PUBLICACIÓN -->
+        <TextView
+            android:id="@+id/tvFechaPublicacion"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Publicado el 25/10/2025"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:layout_marginStart="12dp"
+            app:layout_constraintTop_toBottomOf="@id/tvNombreUsuario"
+            app:layout_constraintStart_toEndOf="@id/imgPerfil"
+            app:layout_constraintEnd_toStartOf="@id/chipVerificado"/>
+
+
+
+
+        <!-- CHIP VERIFICADO -->
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipVerificado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No verificado"
+            android:textSize="12sp"
+            app:chipIcon="@drawable/verificado_icono"
+            app:chipBackgroundColor="#E0E0E0"
+            app:layout_constraintTop_toTopOf="@id/imgPerfil"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+
+
+        <androidx.constraintlayout.widget.Barrier
+            android:id="@+id/barrierHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:barrierDirection="bottom"
+            app:constraint_referenced_ids="imgPerfil"/>
+
+        <!-- CHIP ESTADO -->
+        <com.google.android.material.chip.Chip
+            android:id="@+id/tvEstado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/black"
+            android:text="ENCONTRADO"
+            android:textStyle="bold"
+            app:chipBackgroundColor="#C8E6C9"
+            app:layout_constraintTop_toBottomOf="@id/imgObjeto"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <ImageButton
+            android:id="@+id/btnReportar"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="8dp"
+            android:src="@drawable/icono_reportar"
+            android:background="@drawable/bg_button_comments"
+            android:padding="5dp"
+            app:layout_constraintTop_toTopOf="@id/tvEstado"
+            app:layout_constraintBottom_toBottomOf="@id/tvEstado"
+            app:layout_constraintStart_toEndOf="@id/tvEstado"/>
+
+        <ImageButton
+            android:id="@+id/btnEditar"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/boton_editar"
+            android:background="@android:color/transparent"
+            android:visibility="gone"
+            android:padding="6dp"
+            app:layout_constraintTop_toTopOf="@id/tvEstado"
+            app:layout_constraintBottom_toBottomOf="@id/tvEstado"
+            app:layout_constraintEnd_toStartOf="@id/btnBorrar"/>
+
+        <ImageButton
+            android:id="@+id/btnBorrar"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/boton_borrar"
+            android:background="@android:color/transparent"
+            android:visibility="gone"
+            android:padding="6dp"
+            app:layout_constraintTop_toTopOf="@id/tvEstado"
+            app:layout_constraintBottom_toBottomOf="@id/tvEstado"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- CATEGORÍA -->
+        <TextView
+            android:id="@+id/tvCategoria"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Categoría: Dispositivos electrónicos"
+            android:textColor="#020000"
+            app:layout_constraintTop_toBottomOf="@id/tvEstado"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- RECLAMADO -->
+        <TextView
+            android:id="@+id/reclamo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+
+            android:text="Reclamado por: Nadie aún"
+            android:textColor="#444"
+            app:layout_constraintTop_toBottomOf="@id/tvCategoria"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- FECHA EVENTO -->
+        <TextView
+            android:id="@+id/tvFechaEvento"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Fecha del suceso: 22/10/2025"
+            android:textColor="#444"
+            app:layout_constraintTop_toBottomOf="@id/reclamo"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- LUGAR -->
+        <TextView
+            android:id="@+id/Lugar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Lugar: Parque Central"
+            android:textColor="#444"
+            app:layout_constraintTop_toBottomOf="@id/tvFechaEvento"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- IMAGEN 1:1 con dimensionRatio -->
+        <ImageView
+            android:id="@+id/imgObjeto"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="12dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/imagen_icono"
+            android:background="@drawable/bg_rounded"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintTop_toBottomOf="@id/barrierHeader"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- DESCRIPCIÓN -->
+        <TextView
+            android:id="@+id/Descripcion"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:padding="12dp"
+            android:text="Se perdió un teléfono"
+            android:background="@drawable/bg_description"
+            android:textColor="@android:color/black"
+            app:layout_constraintTop_toBottomOf="@id/Lugar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- BOTÓN COMENTARIOS -->
+        <LinearLayout
+            android:id="@+id/layoutComentarios"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:padding="10dp"
+            android:gravity="center"
+            android:background="@drawable/bg_button_comments"
+            app:layout_constraintTop_toBottomOf="@id/Descripcion"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/comentario"/>
+
+            <TextView
+                android:id="@+id/cantidadcomentarios"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/gray"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 comentarios"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

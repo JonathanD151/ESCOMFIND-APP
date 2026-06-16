@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">ESCOMFIND</string>
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="escomfind">ESCOMFind</string>
+    <string name="inicio_de_sesion">Inicio de Sesión</string>
+    <string name="nombre_de_usuario">Nombre de usuario</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="apellido_paterno">Apellido Paterno</string>
+    <string name="nombre">Nombre</string>
+    <string name="apellido_materno">Apellido Materno</string>
+    <string name="correo_electronico">correo_electronico</string>
+    <string name="telefono">Teléfono</string>
+    <string name="buscar">Buscar...</string>
+    <string name="inicio">Inicio</string>
+    <string name="agregar">Agregar</string>
+    <string name="perfil">Perfil</string>
+    <string name="foto_de_perfil">Foto de perfil</string>
+    <string name="correo">Correo:</string>
+    <string name="telefono_1">Teléfono:</string>
+    <string name="usuario_1">Usuario:</string>
+    <string name="modificardatos">Modificar datos</string>
+    <string name="cerrarsesion">Cerrar Sesion</string>
+    <string name="apellido_materno_1">Apellido Materno:</string>
+    <string name="apellido_paterno_1">Apellido Paterno:</string>
+    <string name="nombre_1">Nombre:</string>
+    <string name="datos_de_contacto">Datos de contacto</string>
+    <string name="datos_personales">Datos personales</string>
+    <string name="crear_publicacion">Crear reporte</string>
+    <string name="imagen_del_objeto">Imagen subida:</string>
+    <string name="seleccionar_imagen">Seleccionar imagen</string>
+    <string name="imagen_seleccionada">Imagen seleccionada</string>
+    <string name="fecha_de_perdida_o_hallazgo">Fecha de pérdida o hallazgo</string>
+    <string name="descripcion_del_objeto_o_situacion">Descripción del objeto o situación</string>
+    <string name="publicar">Publicar</string>
+    <string name="lugar_de_perdida_o_hallazgo">Lugar de pérdida o hallazgo</string>
+    <string name="estado">🔍 Estado:</string>
+    <string name="reclamado">Reclamado por:</string>
+    <string name="publicacion">reporte</string>
+    <string name="categoria">Categoria:</string>
+    <string name="mispublicaciones">Mis reportes\n</string>
+    <string name="editar_publicacion">Editar reporte\n</string>
+    <string name="filtro">filtro\n</string>
+    <string name="categor_a">Categoría</string>
+    <string name="dispositivos_electr_nicos">Dispositivos electrónicos</string>
+    <string name="material_escolar">Material escolar</string>
+    <string name="botellas_tuppers_u_otros">Botellas / tuppers u otros</string>
+    <string name="cartera_dinero_tarjetas_etc">Cartera (Dinero, Tarjetas, etc.)</string>
+    <string name="accesorios">Accesorios</string>
+    <string name="credencial">Credencial</string>
+    <string name="otros">Otros</string>
+    <string name="orden">Orden</string>
+    <string name="m_s_recientes">Más recientes</string>
+    <string name="Reclamado">Reclamado</string>
+    <string name="busco_un_objeto">Busco un objeto</string>
+    <string name="encontre_un_objeto">Encontré un objeto</string>
+    <string name="mas_antiguos">Más antiguos</string>
+    <string name="ropa">Ropa</string>
+    <string name="busqueda">busqueda\n</string>
+    <string name="modificar_datos">Modificar datos personales</string>
+    <string name="he_le_do_y_acepto_el_aviso_de_privacidad_y_los_t_rminos_y_condiciones">He leído y acepto el Aviso de Privacidad y los Términos y Condiciones</string>
+    <string name="no_tienes_publicaciones">No tienes reportes</string>
+    <string name="instrucciones_verificacion">Para verificar tu cuenta, elige cualquiera de los 3 metodos presentados.
+        \nLa boleta y la fotografía de tu credencial deberán ser validados por el administrador.
+        \nVerificación por correo: Se te enviará un link a tu correo institucional, una vez que entres, serás validado automaticamente.\nUna vez enviada, deberás ver el estatus en tu perfil\n
+        \nLa verificación no es obligatoria, pero ayuda a generar confianza entre usuarios al identificar cuentas pertenecientes a la comunidad del Instituto Politécnico Nacional.</string>
+    <string name="desactivar_cuenta">Desactivar cuenta</string>
+    <string name="verificate_con_tu_correo">Verifícate con tu correo</string>
+
+    <string-array name="estado_publicacion">
+        <item>Busco un objeto</item>
+        <item>Encontré un objeto</item>
+    </string-array>
+
+    <string-array name="estado_publicacioneditar">
+        <item>Busco un objeto</item>
+        <item>Encontré un objeto</item>
+        <item>Reclamado</item>
+    </string-array>
+
+    <string-array name="categorias_objetos">
+        <item>Ropa</item>
+        <item>Dispositivos electronicos</item>
+        <item>Material escolar</item>
+        <item>Botellas, tuppers u otros</item>
+        <item>Cartera (Dinero, Tarjetas,etc.)</item>
+        <item>Accesorios (Reloj, pulseras, anillos)</item>
+        <item>Credencial</item>
+        <item>Otros</item>
+    </string-array>
+</resources>
+

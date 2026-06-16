@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:gravity="center"
+    android:background="#000000"
+    android:weightSum="5">
+
+    <ImageButton
+        android:id="@+id/btnHome"
+        android:scaleType="centerInside"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:src="@drawable/home_vector"
+        android:background="@color/black"
+        android:contentDescription="@string/inicio"
+        android:tint="@android:color/white" />
+
+
+
+    <ImageButton
+        android:id="@+id/btnpublicaciones"
+        android:scaleType="centerInside"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:src="@drawable/publicacion_vector"
+        android:background="@color/black"
+        android:contentDescription="@string/publicacion"
+        android:tint="@android:color/white"/>
+
+    <ImageButton
+        android:id="@+id/btnAgregar"
+        android:scaleType="centerInside"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:src="@drawable/add_vector"
+        android:background="@color/black"
+        android:contentDescription="@string/agregar"
+        android:tint="@android:color/white" />
+
+    <ImageButton
+        android:id="@+id/btnbusqueda"
+        android:scaleType="centerInside"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:src="@drawable/search_icon"
+        android:background="@color/black"
+        android:contentDescription="@string/busqueda"
+        android:tint="@android:color/white"/>
+
+    <ImageButton
+        android:id="@+id/btnPerfil"
+        android:scaleType="centerInside"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:src="@drawable/account_vector"
+        android:background="@color/black"
+        android:contentDescription="@string/perfil"
+        android:tint="@android:color/white" />
+
+
+</LinearLayout>
